@@ -76,7 +76,10 @@ export const LoginScreen: React.FC<LoginScreenProps> = ({ onLoginSuccess }) => {
                 <Mail size={16} className="login-input-icon" />
                 <input
                   id="login-email"
-                  type="email"
+                  type="text"
+                  inputMode="email"
+                  autoCapitalize="none"
+                  spellCheck={false}
                   required
                   autoComplete="email"
                   placeholder="usuario@migusto.com.ar"
